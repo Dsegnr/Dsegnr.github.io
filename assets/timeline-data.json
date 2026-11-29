@@ -216,7 +216,7 @@
       "date": "2026.11",
       "category": "competition",
       "title": "AIC 脑电竞赛结项",
-      "subtitle": "省赛三等奖 · 未晋级国赛",
+      "subtitle": "省赛三等奖",
       "description": "担任队长，正式使用V448冻结推理链。赛方反馈算法准确率90.97%，未独立复算正式真值；2026年11月29日结项。",
       "link": "https://github.com/Dsegnr/aic2026-ssvep",
       "linkLabel": "查看公开代码与模型"
