@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-25",
+  "updated": "2026-11-29",
   "events": [
     {
       "id": "enrollment",
@@ -215,11 +215,11 @@
       "id": "aic-eeg-second",
       "date": "2026.11",
       "category": "competition",
-      "title": "AIC 脑电信号识别",
-      "subtitle": "省赛二等奖 · 晋级国赛（公示中）",
-      "description": "第八届全球校园人工智能算法精英大赛脑电信号特征提取与识别赛项获省赛二等奖、晋级国赛（公示中，公示期至2026年11月27日）。",
-      "link": "#project-ssvep",
-      "linkLabel": "查看脑电赛项"
+      "title": "AIC 脑电竞赛结项",
+      "subtitle": "省赛三等奖 · 未晋级国赛",
+      "description": "担任队长，正式使用V448冻结推理链。赛方反馈算法准确率90.97%，未独立复算正式真值；2026年11月29日结项。",
+      "link": "https://github.com/Dsegnr/aic2026-ssvep",
+      "linkLabel": "查看公开代码与模型"
     }
   ]
 }
