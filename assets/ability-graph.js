@@ -21,7 +21,7 @@ const NODES=[
  {id:'gis',name:'GIS / SUMO',type:'技术',group:'engineering',p:[36,-27,8],description:'畅途灵控中的连通交通仿真、地图回放和SuperMap空间查询；边坡项目中的地形可视化。',anchor:'project-changtu'},
 
  {id:'market',name:'正大杯市调',type:'竞赛经历',group:'algorithms',p:[29,-29,-4],description:'全国大学生市场调查与分析大赛：个人知识赛网考87分合格，团队实践赛筹备中。',anchor:'competition-market'},
- {id:'ssvep',name:'AIC · SSVEP',type:'竞赛项目',group:'algorithms',p:[-35,-4,-24],description:'AIC 脑电信号特征提取与识别赛项，面向稳态视觉诱发电位（SSVEP）分类；负责信号处理、分类建模与评测。2026年省赛三等奖；与DEAP/SEED情感识别科研独立。',anchor:'project-ssvep'},
+ {id:'ssvep',name:'AIC · SSVEP',type:'竞赛项目',group:'algorithms',p:[-35,-4,-24],description:'AIC 脑电赛项队长，负责稳态视觉诱发电位（SSVEP）信号处理、分类建模与评测。团队获 2026 年省赛三等奖。',anchor:'project-ssvep'},
  {id:'sciencedb',name:'ScienceDB 数据',type:'科研数据成果',group:'research',p:[-33,25,24],description:'以第一作者在 Science Data Bank 发布滑坡监测数据与方法复现材料（V1，2026.10.14）。成果介绍附公开 DOI。',anchor:'research-data'},
  {id:'threejs',name:'Three.js',type:'技术',group:'engineering',p:[34,9,24],description:'开发星图个人经历三维技术图谱，关联简历经历、技术节点与原文证据，支持选择、筛选、旋转与缩放。',anchor:'project-xingtu'},
  {id:'person',name:'王佳豪',type:'个人',group:'person',p:[0,0,0],description:'河南工业大学计算机科学与技术本科生，开展跨被试脑电研究，参与算法与软件工程项目。',anchor:'summary'},
@@ -29,7 +29,7 @@ const NODES=[
  {id:'aic',name:'多模态检测',type:'竞赛项目',group:'research',p:[-19,-13,-13],description:'城市场景视觉多模态目标检测，涉及 PyTorch、YOLO 与多模态融合，获 AIC 省赛三等奖。',anchor:'project-aic'},
  {id:'xingtu',name:'星图',type:'团队项目',group:'engineering',p:[22,13,-5],description:'负责个人中心、简历与企业信息模块、个人经历三维图谱，以及首页、星河登录动画和品牌统一；承担实验复核、部署迁移与版本发布。新增连续小星网页交互与媒体优化，另开展尚未上线的离线简历 BERT 试验。项目用于“揭榜挂帅”及第三届“讯飞杯”AI+教育方向参赛。',anchor:'project-xingtu'},
  {id:'secops',name:'Sentinel',type:'个人项目',group:'engineering',p:[-28,-20,13],description:'本地安全研判与防御工具原型，包含公开情报、证据报告、主机基线与告警管理；仍在持续完善。',anchor:'project-secops'},
- {id:'quantum',name:'量子编译',type:'算法项目',group:'algorithms',p:[13,-18,14],description:'使用 Python、Cirq 与 SABRE 进行噪声自适应量子线路布局与路由优化。',anchor:'project-quantum'},
+ {id:'quantum',name:'量子编译',type:'算法项目',group:'algorithms',p:[13,-18,14],description:'担任队长，负责噪声自适应量子线路布局、路由优化与评测。',anchor:'project-quantum'},
  {id:'modeling',name:'数学建模',type:'竞赛项目',group:'algorithms',p:[2,26,-15],description:'担任高教社杯、APMCM 与华数杯队长，分别研究干扰源定位清除、水质预测评估和导电介质仿真优化；获河南赛区省级一等奖、本科组二等奖及本科生组全国三等奖。',anchor:'project-modeling'},
  {id:'pytorch',name:'PyTorch',type:'技术',group:'research',p:[-34,3,14],description:'用于模型训练、推理与实验评估；关联脑电研究与多模态检测经历。',anchor:'skills'},
  {id:'mamba',name:'Mamba / SSM',type:'技术',group:'research',p:[-18,27,-13],description:'状态空间模型相关研究实践，应用于脑电时空特征建模。',anchor:'project-eeg'},

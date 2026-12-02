@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-12-02",
   "events": [
     {
       "id": "enrollment",
@@ -20,6 +20,26 @@
       "description": "从深度学习基础、阅读和复现论文开始，逐步转向独立提出问题、设计方法和推进实验。目前持续开展跨被试脑电情感识别研究。",
       "link": "#project-eeg",
       "linkLabel": "科研经历"
+    },
+    {
+      "id": "iflytek-city",
+      "date": "2025.12",
+      "category": "competition",
+      "title": "第二届讯飞杯",
+      "subtitle": "畅途灵控 · AI+城市",
+      "description": "参加河南工业大学第二届“讯飞杯”AI+城市方向。参赛项目聚焦实时转向车道级交通管控。",
+      "link": "#project-changtu",
+      "linkLabel": "畅途灵控"
+    },
+    {
+      "id": "challenge-grain",
+      "date": "2026.03.09",
+      "category": "competition",
+      "title": "挑战杯院级初赛",
+      "subtitle": "“粮心”守护 · 二等奖",
+      "description": "参与粮库动态监管项目中的粮情与品质预测。信息学院于 3 月 9 日公示初赛结果。",
+      "link": "https://computer.haut.edu.cn/info/1008/31132.htm",
+      "linkLabel": "学院结果公示"
     },
     {
       "id": "sports",
@@ -212,7 +232,7 @@
       "linkLabel": "查看边坡哨兵"
     },
     {
-      "id": "aic-eeg-second",
+      "id": "aic-eeg-2026",
       "date": "2026.11",
       "category": "competition",
       "title": "AIC 脑电竞赛结项",
@@ -220,6 +240,16 @@
       "description": "担任队长，正式使用V448冻结推理链。赛方反馈算法准确率90.97%，未独立复算正式真值；2026年11月29日结项。",
       "link": "https://github.com/Dsegnr/aic2026-ssvep",
       "linkLabel": "查看公开代码与模型"
+    },
+    {
+      "id": "apmcm-english",
+      "date": "2026.11",
+      "category": "competition",
+      "title": "APMCM 英文学术写作",
+      "subtitle": "C 题 · 团队提交",
+      "description": "APMCM 2026 英文学术写作赛项 C 题：非洲企鹅海上声学通信与回放响应。团队于 11 月提交英文论文及支撑材料。",
+      "link": "#project-modeling",
+      "linkLabel": "数学建模经历"
     }
   ]
 }
