@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-09",
   "events": [
     {
       "id": "enrollment",
@@ -250,6 +250,16 @@
       "description": "APMCM 2026 英文学术写作赛项 C 题：非洲企鹅海上声学通信与回放响应。团队于 11 月提交英文论文及支撑材料。",
       "link": "#project-modeling",
       "linkLabel": "数学建模经历"
+    },
+    {
+      "id": "eeg-desk-release",
+      "date": "2026.12.09",
+      "category": "engineering",
+      "title": "科研证据工作台开源",
+      "subtitle": "eeg-research-desk · Codex Skill",
+      "description": "独立构建并开源面向跨被试 EEG 研究的科研证据工作台 Skill，覆盖论文与源码审查、评测口径核验、负结果检索及证据关联汇报与交接。配套可配置的只读本地检索脚本、空白模板和虚构示例。",
+      "link": "#project-eeg-desk",
+      "linkLabel": "查看开源科研工作台"
     }
   ]
 }
