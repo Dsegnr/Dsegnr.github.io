@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "events": [
     {
       "id": "enrollment",
@@ -132,6 +132,56 @@
       "linkLabel": "项目与评测实现"
     },
     {
+      "id": "cumcm",
+      "date": "2026.11",
+      "category": "competition",
+      "title": "高教社杯",
+      "subtitle": "河南赛区省级一等奖",
+      "description": "担任队长，2026 高教社杯全国大学生数学建模竞赛获河南赛区省级一等奖。",
+      "link": "https://github.com/Dsegnr/math-modeling/tree/main/cumcm-2026",
+      "linkLabel": "论文与代码"
+    },
+    {
+      "id": "innovation-2026",
+      "date": "2026.11",
+      "category": "competition",
+      "title": "创新大赛",
+      "subtitle": "嘉粮守护 · 省级三等奖",
+      "description": "作为团队成员参加“嘉粮守护，科技先行—基于激光雷达的粮食库存数量实时在线检测系统”项目，获中国国际大学生创新大赛（2026）省级三等奖。",
+      "link": "#project-jialiang",
+      "linkLabel": "嘉粮守护项目经历"
+    },
+    {
+      "id": "sensor-second",
+      "date": "2026.11",
+      "category": "competition",
+      "title": "传感器创新创业大赛",
+      "subtitle": "边坡哨兵 · 河南赛区省级二等奖",
+      "description": "边坡哨兵：空天地一体化滑坡监测预警系统获第十届中国（国际）传感器创新创业大赛高校组创新应用类河南赛区省级二等奖。",
+      "link": "#project-landslide",
+      "linkLabel": "查看边坡哨兵"
+    },
+    {
+      "id": "aic-eeg-2026",
+      "date": "2026.11",
+      "category": "competition",
+      "title": "AIC 脑电竞赛结项",
+      "subtitle": "省赛三等奖",
+      "description": "担任队长，正式使用V448冻结推理链。赛方反馈算法准确率90.97%，未独立复算正式真值；2026年11月29日结项。",
+      "link": "https://github.com/Dsegnr/aic2026-ssvep",
+      "linkLabel": "查看公开代码与模型"
+    },
+    {
+      "id": "apmcm-english",
+      "date": "2026.11",
+      "category": "competition",
+      "title": "APMCM 英文学术写作",
+      "subtitle": "C 题 · 团队提交",
+      "description": "APMCM 2026 英文学术写作赛项 C 题：非洲企鹅海上声学通信与回放响应。团队于 11 月提交英文论文及支撑材料。",
+      "link": "#project-modeling",
+      "linkLabel": "数学建模经历"
+    },
+    {
       "id": "copyright",
       "date": "2026.11.02–03",
       "category": "achievement",
@@ -152,16 +202,6 @@
       "linkLabel": "星图项目经历"
     },
     {
-      "id": "cumcm",
-      "date": "2026.11",
-      "category": "competition",
-      "title": "高教社杯",
-      "subtitle": "河南赛区省级一等奖",
-      "description": "担任队长，2026 高教社杯全国大学生数学建模竞赛获河南赛区省级一等奖。",
-      "link": "https://github.com/Dsegnr/math-modeling/tree/main/cumcm-2026",
-      "linkLabel": "论文与代码"
-    },
-    {
       "id": "mcm-skill",
       "date": "2026.11.21",
       "category": "achievement",
@@ -180,16 +220,6 @@
       "description": "独立整理代码、写作与交付材料三个模块，提供行为与事实保护规则、安装说明和合成示例。",
       "link": "#project-humanize",
       "linkLabel": "查看独立技能项目"
-    },
-    {
-      "id": "innovation-2026",
-      "date": "2026.11",
-      "category": "competition",
-      "title": "创新大赛",
-      "subtitle": "嘉粮守护 · 省级三等奖",
-      "description": "作为团队成员参加“嘉粮守护，科技先行—基于激光雷达的粮食库存数量实时在线检测系统”项目，获中国国际大学生创新大赛（2026）省级三等奖。",
-      "link": "#project-jialiang",
-      "linkLabel": "嘉粮守护项目经历"
     },
     {
       "id": "xiaoxing-web",
@@ -222,34 +252,14 @@
       "linkLabel": "查看对应项目"
     },
     {
-      "id": "sensor-second",
-      "date": "2026.11",
-      "category": "competition",
-      "title": "传感器创新创业大赛",
-      "subtitle": "边坡哨兵 · 河南赛区省级二等奖",
-      "description": "边坡哨兵：空天地一体化滑坡监测预警系统获第十届中国（国际）传感器创新创业大赛高校组创新应用类河南赛区省级二等奖。",
-      "link": "#project-landslide",
-      "linkLabel": "查看边坡哨兵"
-    },
-    {
-      "id": "aic-eeg-2026",
-      "date": "2026.11",
-      "category": "competition",
-      "title": "AIC 脑电竞赛结项",
-      "subtitle": "省赛三等奖",
-      "description": "担任队长，正式使用V448冻结推理链。赛方反馈算法准确率90.97%，未独立复算正式真值；2026年11月29日结项。",
-      "link": "https://github.com/Dsegnr/aic2026-ssvep",
-      "linkLabel": "查看公开代码与模型"
-    },
-    {
-      "id": "apmcm-english",
-      "date": "2026.11",
-      "category": "competition",
-      "title": "APMCM 英文学术写作",
-      "subtitle": "C 题 · 团队提交",
-      "description": "APMCM 2026 英文学术写作赛项 C 题：非洲企鹅海上声学通信与回放响应。团队于 11 月提交英文论文及支撑材料。",
-      "link": "#project-modeling",
-      "linkLabel": "数学建模经历"
+      "id": "copyright-registered",
+      "date": "2026.12.08",
+      "category": "achievement",
+      "title": "四项软件著作权登记",
+      "subtitle": "三项列第一著作权人 · 一项列第六著作权人",
+      "description": "边坡哨兵、滑坡多传感器融合与涌浪风险估算、星图简历、企业岗位能力图谱四项软件 V1.0 已取得登记证书。另有一项申请仍按已受理单独记录。",
+      "link": "#software-copyright",
+      "linkLabel": "查看登记信息"
     },
     {
       "id": "eeg-desk-release",
