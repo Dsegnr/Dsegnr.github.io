@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-15",
   "events": [
     {
       "id": "enrollment",
@@ -270,6 +270,16 @@
       "description": "独立构建并开源面向跨被试 EEG 研究的科研证据工作台 Skill，覆盖论文与源码审查、评测口径核验、负结果检索及证据关联汇报与交接。配套可配置的只读本地检索脚本、空白模板和虚构示例。",
       "link": "#project-eeg-desk",
       "linkLabel": "查看开源科研工作台"
+    },
+    {
+      "id": "xingtu-iflytek-semifinal",
+      "date": "2026.12.14",
+      "category": "achievement",
+      "title": "星图入围讯飞杯半决赛",
+      "subtitle": "第三届讯飞杯 · AI+教育方向 · 队长",
+      "description": "担任 XINGTU 科技队队长。星图——新一代信息技术岗位图谱与智能匹配系统入围河南工业大学第三届“讯飞杯”AI+创新应用大赛半决赛，公示名单共 22 支队伍。",
+      "link": "#project-xingtu",
+      "linkLabel": "查看星图项目"
     }
   ]
 }
