@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-22",
   "events": [
     {
       "id": "enrollment",
@@ -280,6 +280,26 @@
       "description": "担任 XINGTU 科技队队长。星图——新一代信息技术岗位图谱与智能匹配系统入围河南工业大学第三届“讯飞杯”AI+创新应用大赛半决赛，公示名单共 22 支队伍。",
       "link": "#project-xingtu",
       "linkLabel": "查看星图项目"
+    },
+    {
+      "id": "water-device",
+      "date": "2026.12.17",
+      "category": "engineering",
+      "title": "地表水电导率模拟设备",
+      "subtitle": "Python 课程项目 · HJ 212—2017",
+      "description": "完成设备模拟与现场答辩。接收端按字节分帧并校验 CRC，可查询或修改上报间隔，也能接收停止上报命令。",
+      "link": "#project-water",
+      "linkLabel": "查看课程项目"
+    },
+    {
+      "id": "looktrace",
+      "date": "2026.12.21",
+      "category": "engineering",
+      "title": "Looktrace 2.2",
+      "subtitle": "商品库存与穿搭推荐 · 个人项目",
+      "description": "按颜色和尺码对比六家商户的库存快照。目录和详情不一致时保留两侧记录，缺货时只替换需要调整的单品。",
+      "link": "#project-looktrace",
+      "linkLabel": "查看项目与演示"
     }
   ]
 }
